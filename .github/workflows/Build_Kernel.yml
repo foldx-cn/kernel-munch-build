@@ -217,7 +217,7 @@ jobs:
 
           echo "正在下载 Clang 14 (r450784d — 4.19 内核兼容版本)..."
           cd "$TOOLCHAIN_DIR/clang"
-          wget -q https://android.googlesource.com/platform/prebuilts/clang/host/linux-x86/+archive/refs/heads/main/clang-r450784d.tar.gz -O clang-r450784d.tar.gz
+          wget -q https://android.googlesource.com/platform/prebuilts/clang/host/linux-x86/+archive/refs/heads/android13-release/clang-r450784d.tar.gz -O clang-r450784d.tar.gz
           tar -xzf clang-r450784d.tar.gz
           rm clang-r450784d.tar.gz
 
