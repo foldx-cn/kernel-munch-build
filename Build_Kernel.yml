@@ -212,6 +212,8 @@ jobs:
 
           if [ "$KSU_VARIANT" == "SukiSU-Ultra" ]; then
             curl -LSs "https://raw.githubusercontent.com/ShirkNeko/SukiSU-Ultra/susfs-dev/kernel/setup.sh" | bash -s susfs-dev
+          elif [ "$KSU_VARIANT" == "SukiSU-Nova" ]; then
+            curl -LSs "https://raw.githubusercontent.com/xianwan1314/SukiSU-Ultra/builtin/kernel/setup.sh" | bash -s builtin
           elif [ "$KSU_VARIANT" == "RKSU" ]; then
             curl -LSs "https://raw.githubusercontent.com/rsuntk/KernelSU/susfs-v1.5.5/kernel/setup.sh" | bash -s susfs-v1.5.5
           elif [ "$KSU_VARIANT" == "KernelSU" ]; then
