@@ -41,6 +41,7 @@ on:
         default: 'SukiSU-Ultra'
         options:
           - 'SukiSU-Ultra'
+          - 'SukiSU-Nova'
           - 'RKSU'
           - 'KernelSU'
           - 'None'
